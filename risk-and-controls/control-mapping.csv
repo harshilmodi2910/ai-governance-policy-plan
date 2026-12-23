@@ -1,0 +1,4 @@
+act,action_item,risks_addressed,csf_functions,csf_subcategories,mccumber_cube_focus
+ACT1,AI Acceptable Use Policy,"1, 4","GV, PR","GV.PO-01 (policy is established and communicated); PR.AA-03 (users and services are authenticated)",Policy and practices + human factors; confidentiality; processing
+ACT2,AI Data Privacy and Protection Policy; Third-Party AI Vendor Governance Policy,"2, 5","GV, PR","GV.SC-05 and GV.SC-06 (supplier requirements and due diligence); PR.DS-01 and PR.DS-02 (data at rest and in transit)",Policy and practices; confidentiality + integrity; storage + transmission
+ACT3,Compliance Plan,"1, 3, 5","PR, DE, ID, GV","PR.AT-01 (training); DE.CM-09 (monitoring); ID.IM-01 (improvement); GV.OV-01 (oversight)",Human factors + policy and practices; confidentiality + integrity; all three states

@@ -1,0 +1,7 @@
+item,performer,act,cost_per_item,quantity,total_usd
+AI policy development labor,Contractor (project team),"ACT1, ACT2",$100 per hour,60 hours,6000
+Legal and regulatory review,Contractor (law firm),"ACT1, ACT2",$250 per hour,15 hours,3750
+Policy management software license,Contractor (software vendor),ACT3,"$2,000 per year",one license,2000
+HR employee AI training course,Contractor (training vendor),ACT3,"$1,500 per course",one course,1500
+Quarterly compliance audits,Internal (company employees),ACT3,$100 per hour,32 hours,3200
+Grand total,,,,,16450

@@ -1,0 +1,6 @@
+risk_rank,cyber_threat,cyber_risk,likelihood,impact,action_items
+1,Unapproved GenAI use (shadow AI),Leakage of customer PII and company information due to employees entering it into public AI tools,High,High,"ACT1, ACT3"
+2,Vulnerable third-party AI services,Unauthorized access to booking systems and customer records due to a vulnerability in a vendor's AI product or its connection to the company,Medium,High,ACT2
+3,AI-enabled phishing and social engineering,Theft of employee credentials and customer data due to a successful phishing attack that uses AI-generated messages,High,Medium,ACT3
+4,Account takeover of AI tool accounts,Unauthorized access to chat histories that contain customer data due to a stolen or weak password on an AI tool account,Medium,Medium,ACT1
+5,Prompt injection,Unauthorized itinerary changes or exposure of booking data due to hidden instructions in text that an AI tool reads,Medium,Medium,"ACT2, ACT3"
